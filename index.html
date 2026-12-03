@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ✏️ EDIT: The title shown in the browser tab and Google results -->
+  <title>Coastline Shine Mobile Detailing | San Diego Car Detailing</title>
+  <meta name="description" content="Mobile car detailing in San Diego. We come to your home or office. Washes, interior deep cleans, paint correction and ceramic coating.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       DEMO NOTICE — this is a practice site for a made-up business.
+       Delete this bar when you use the site for a real client.
+       ============================================================ -->
+  <div class="demo-bar">
+    Demo website — "Coastline Shine" is a fictional business. Nothing on this page is real.
+  </div>
+
+  <!-- ============================================================
+       HEADER / MENU
+       ============================================================ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- ✏️ EDIT: Business name (logo text) -->
+      <a href="#home" class="logo">
+        <span class="logo-mark">◆</span> Coastline<span class="logo-accent">Shine</span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav">
+        <a href="#services">Services</a>
+        <a href="#results">Results</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#area">Service Area</a>
+        <a href="#contact">Contact</a>
+        <a href="#book" class="btn btn-primary btn-small">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         HERO (the big top section)
+         ============================================================ -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <!-- ✏️ EDIT: Small line above the headline -->
+          <p class="eyebrow">Mobile Detailing · San Diego County</p>
+          <!-- ✏️ EDIT: Main headline -->
+          <h1>Showroom shine,<br>right in your driveway.</h1>
+          <!-- ✏️ EDIT: Short sales pitch -->
+          <p class="hero-sub">
+            We bring the water, power and pro-grade products to your home or office.
+            You get your weekend back — and a car that looks brand new.
+          </p>
+          <div class="hero-buttons">
+            <a href="#book" class="btn btn-primary btn-large">Book Now</a>
+            <a href="#services" class="btn btn-ghost btn-large">See Prices</a>
+          </div>
+          <!-- ✏️ EDIT: Trust badges -->
+          <ul class="hero-badges">
+            <li>★ 4.9 average rating</li>
+            <li>✓ Fully insured</li>
+            <li>✓ Eco-friendly products</li>
+          </ul>
+        </div>
+        <div class="hero-image">
+          <!-- 🖼️ PICTURE: Replace images/hero.svg with your own photo (e.g. images/hero.jpg) -->
+          <img src="images/hero.svg" alt="A freshly detailed car gleaming in the sun">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SERVICES & PRICES
+         To add a service: copy one <article class="price-card"> ... </article>
+         block and paste it right after another one.
+         ============================================================ -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Services &amp; Prices</p>
+          <h2>Simple packages. Honest prices.</h2>
+          <p>Prices are for sedans. SUVs and trucks add $30. No hidden fees.</p>
+        </div>
+
+        <div class="price-grid">
+
+          <!-- ✏️ EDIT: Service 1 -->
+          <article class="price-card">
+            <h3>Express Wash</h3>
+            <p class="price">$79</p>
+            <p class="price-note">About 1 hour</p>
+            <ul>
+              <li>Hand wash &amp; dry</li>
+              <li>Wheels &amp; tires cleaned</li>
+              <li>Windows inside &amp; out</li>
+              <li>Quick interior vacuum</li>
+            </ul>
+            <a href="#book" class="btn btn-outline">Book Now</a>
+          </article>
+
+          <!-- ✏️ EDIT: Service 2 (the "featured" one has an extra class) -->
+          <article class="price-card featured">
+            <span class="tag">Most Popular</span>
+            <h3>Full Detail</h3>
+            <p class="price">$189</p>
+            <p class="price-note">About 3 hours</p>
+            <ul>
+              <li>Everything in Express Wash</li>
+              <li>Deep interior shampoo</li>
+              <li>Leather clean &amp; condition</li>
+              <li>Clay bar &amp; hand wax</li>
+            </ul>
+            <a href="#book" class="btn btn-primary">Book Now</a>
+          </article>
+
+          <!-- ✏️ EDIT: Service 3 -->
+          <article class="price-card">
+            <h3>Interior Refresh</h3>
+            <p class="price">$129</p>
+            <p class="price-note">About 2 hours</p>
+            <ul>
+              <li>Seats &amp; carpets shampooed</li>
+              <li>Dash, vents &amp; console detailed</li>
+              <li>Stain &amp; odor treatment</li>
+              <li>Pet hair removal</li>
+            </ul>
+            <a href="#book" class="btn btn-outline">Book Now</a>
+          </article>
+
+          <!-- ✏️ EDIT: Service 4 -->
+          <article class="price-card">
+            <h3>Ceramic Coating</h3>
+            <p class="price">$599</p>
+            <p class="price-note">Full day · lasts 2+ years</p>
+            <ul>
+              <li>Paint correction polish</li>
+              <li>Ceramic coating on paint</li>
+              <li>Wheels &amp; glass coated</li>
+              <li>Water beads right off</li>
+            </ul>
+            <a href="#book" class="btn btn-outline">Book Now</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         BEFORE & AFTER PHOTOS
+         Each "compare" box has a BEFORE picture and an AFTER picture.
+         Drag the slider to reveal the difference.
+         ============================================================ -->
+    <section id="results" class="section section-dark">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Before &amp; After</p>
+          <h2>See the difference</h2>
+          <p>Drag the slider on each photo to compare.</p>
+        </div>
+
+        <div class="compare-grid">
+
+          <!-- 🖼️ PICTURES: Before/after pair 1 -->
+          <figure class="compare">
+            <div class="compare-frame">
+              <img src="images/after-1.svg" alt="Paint after polishing" class="compare-after">
+              <div class="compare-before">
+                <img src="images/before-1.svg" alt="Paint before polishing">
+              </div>
+              <span class="compare-label label-before">Before</span>
+              <span class="compare-label label-after">After</span>
+              <input type="range" min="0" max="100" value="50" class="compare-slider" aria-label="Compare before and after">
+            </div>
+            <figcaption>Paint correction — swirl marks removed</figcaption>
+          </figure>
+
+          <!-- 🖼️ PICTURES: Before/after pair 2 -->
+          <figure class="compare">
+            <div class="compare-frame">
+              <img src="images/after-2.svg" alt="Interior after cleaning" class="compare-after">
+              <div class="compare-before">
+                <img src="images/before-2.svg" alt="Interior before cleaning">
+              </div>
+              <span class="compare-label label-before">Before</span>
+              <span class="compare-label label-after">After</span>
+              <input type="range" min="0" max="100" value="50" class="compare-slider" aria-label="Compare before and after">
+            </div>
+            <figcaption>Interior refresh — stains &amp; pet hair gone</figcaption>
+          </figure>
+
+          <!-- 🖼️ PICTURES: Before/after pair 3 -->
+          <figure class="compare">
+            <div class="compare-frame">
+              <img src="images/after-3.svg" alt="Wheel after cleaning" class="compare-after">
+              <div class="compare-before">
+                <img src="images/before-3.svg" alt="Wheel before cleaning">
+              </div>
+              <span class="compare-label label-before">Before</span>
+              <span class="compare-label label-after">After</span>
+              <input type="range" min="0" max="100" value="50" class="compare-slider" aria-label="Compare before and after">
+            </div>
+            <figcaption>Wheels — brake dust stripped away</figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CUSTOMER REVIEWS  (all names and reviews are made up)
+         ============================================================ -->
+    <section id="reviews" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Reviews</p>
+          <h2>Drivers love the shine</h2>
+          <p>Sample reviews for this demo — the customers are fictional.</p>
+        </div>
+
+        <div class="review-grid">
+          <!-- ✏️ EDIT: Review 1 -->
+          <blockquote class="review">
+            <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <p>"They showed up on time, worked right in my driveway, and my 8-year-old SUV looks like it just left the dealer."</p>
+            <footer>— Sample Customer A, Chula Vista</footer>
+          </blockquote>
+
+          <!-- ✏️ EDIT: Review 2 -->
+          <blockquote class="review">
+            <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <p>"Two dogs, one beach trip a week. I honestly thought the back seat was a lost cause. It's spotless."</p>
+            <footer>— Sample Customer B, Pacific Beach</footer>
+          </blockquote>
+
+          <!-- ✏️ EDIT: Review 3 -->
+          <blockquote class="review">
+            <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <p>"Got the ceramic coating. Six months later, rain still beads right off. Worth every penny."</p>
+            <footer>— Sample Customer C, Escondido</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SERVICE AREA + BUSINESS HOURS
+         ============================================================ -->
+    <section id="area" class="section section-alt">
+      <div class="container two-col">
+
+        <div class="card">
+          <p class="eyebrow">Service Area</p>
+          <h2>We come to you</h2>
+          <p>Mobile service across San Diego County. Not sure if we cover your street? Just ask.</p>
+          <!-- ✏️ EDIT: Neighborhoods / cities you serve -->
+          <ul class="area-list">
+            <li>Downtown San Diego</li>
+            <li>La Jolla</li>
+            <li>Pacific Beach</li>
+            <li>Mission Valley</li>
+            <li>Chula Vista</li>
+            <li>Coronado</li>
+            <li>Carlsbad</li>
+            <li>Escondido</li>
+            <li>El Cajon</li>
+            <li>Poway</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <p class="eyebrow">Business Hours</p>
+          <h2>When we work</h2>
+          <!-- ✏️ EDIT: Your opening hours -->
+          <table class="hours">
+            <tr><td>Monday – Friday</td><td>7:00 AM – 6:00 PM</td></tr>
+            <tr><td>Saturday</td><td>8:00 AM – 5:00 PM</td></tr>
+            <tr><td>Sunday</td><td>Closed</td></tr>
+          </table>
+          <p class="small">Evening appointments available on request.</p>
+          <a href="#book" class="btn btn-primary">Book Now</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         BOOKING / CONTACT FORM
+         This form is a DEMO: it does NOT send anything anywhere.
+         When you press "Request Booking" it just shows a thank-you message.
+         ============================================================ -->
+    <section id="book" class="section book-section">
+      <div class="container two-col">
+
+        <div id="contact" class="contact-info">
+          <p class="eyebrow">Book Now</p>
+          <h2>Ready for that new-car feeling?</h2>
+          <p>Send a request and we'll confirm your time within a few hours.</p>
+
+          <!-- ✏️ EDIT: Contact details (these are fake on purpose:
+               555-01xx phone numbers and example.com emails are reserved for demos) -->
+          <ul class="contact-list">
+            <li><strong>Phone:</strong> <a href="tel:+16195550142">(619) 555-0142</a></li>
+            <li><strong>Email:</strong> <a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li><strong>Based in:</strong> San Diego, CA (mobile — we come to you)</li>
+          </ul>
+        </div>
+
+        <form class="booking-form card" id="booking-form" novalidate>
+          <p class="form-warning">Demo form — nothing you type is sent or saved.</p>
+
+          <label>Your name
+            <input type="text" name="name" required placeholder="Jane Doe">
+          </label>
+
+          <label>Phone or email
+            <input type="text" name="contact" required placeholder="(619) 555-0100">
+          </label>
+
+          <div class="form-row">
+            <label>Service
+              <!-- ✏️ EDIT: Keep these in sync with your Services section -->
+              <select name="service" required>
+                <option value="">Choose one…</option>
+                <option>Express Wash — $79</option>
+                <option>Full Detail — $189</option>
+                <option>Interior Refresh — $129</option>
+                <option>Ceramic Coating — $599</option>
+              </select>
+            </label>
+
+            <label>Preferred date
+              <input type="date" name="date" required>
+            </label>
+          </div>
+
+          <label>Vehicle &amp; notes <span class="optional">(optional)</span>
+            <textarea name="notes" rows="3" placeholder="e.g. 2019 Honda CR-V, lots of dog hair"></textarea>
+          </label>
+
+          <button type="submit" class="btn btn-primary btn-large btn-block">Request Booking</button>
+          <p class="form-message" role="status" aria-live="polite"></p>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <!-- ✏️ EDIT: Business name in the footer -->
+      <p>© <span id="year"></span> Coastline Shine Mobile Detailing · San Diego, CA</p>
+      <p class="small">Demo website for a fictional business. Not a real company.</p>
+    </div>
+  </footer>
+
+  <!-- Sticky "Book Now" button that shows on phones -->
+  <a href="#book" class="btn btn-primary mobile-book">Book Now</a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
